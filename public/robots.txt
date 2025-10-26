@@ -1,0 +1,24 @@
+# robots.txt for Taaza - Fresh Meat Delivery
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow admin, private, or dynamic pages (add as needed)
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap location
+Sitemap: https://taaza.com/sitemap.xml
+
+# Crawl-delay (optional, adjust as needed)
+Crawl-delay: 1
